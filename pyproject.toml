@@ -38,6 +38,7 @@ explicit = true
 
 [dependency-groups]
 dev = [
+    "pylint>=4.0.5",
     "pyright>=1.1.410",
     "ruff>=0.15.15",
 ]
